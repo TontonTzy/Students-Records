@@ -1,0 +1,82 @@
+/*REGISTRATION.PHP STYLE*/
+* {
+  margin: 0;
+  border: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+.nav {
+  animation: delay 1s;
+}
+img {
+  width: 100vw;
+  height: 30vh;
+  box-shadow: 6px 6px 15px #c1c1c1;
+}
+@keyframes delay {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 50px;
+}
+
+.title h1 {
+  text-align: center;
+  font-family: arial;
+  color: #555555;
+  margin-top: 20px;
+}
+form {
+  background-color: white;
+  border: solid 1px black;
+  width: 370px;
+  height: 380px;
+  padding: 5px;
+  border-radius: 12px;
+  align-items: center;
+  box-shadow: 5px 5px 10px #cccccc, -5px -5px 10px #f4f4f4;
+}
+
+.name input[type="text"],
+input[type="number"] {
+  margin: 10px 10px 10px 44px;
+  height: 35px;
+  width: 280px;
+  border: solid 1px black;
+  border-radius: 10px;
+  padding: 2px 0 0 5px;
+}
+
+.logo1 {
+  justify-content: center;
+  display: grid;
+  margin: 10px 0 20px 0;
+}
+
+.btn {
+  display: grid;
+  justify-content: center;
+}
+button {
+  height: 35px;
+  width: 150px;
+  background-color: blue;
+  color: white;
+  border-radius: 10px;
+  margin: 18px 0 0 0;
+  border: solid 1px black;
+  cursor: pointer;
+}
+
+
+/* end ofREGISTRATION.PHP STYLE*/
